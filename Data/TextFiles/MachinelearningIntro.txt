@@ -1,0 +1,12 @@
+
+Machine learning (ML) is a branch of artificial intelligence in which computers learn patterns from data and use them to make predictions or decisions without being explicitly programmed for every rule. It powers recommendations, spam filters, speech recognition, fraud detection, medical analysis, and generative AI.
+How machine learning works
+A typical ML system follows this process:
+
+Collect data — Examples may be numbers, text, images, audio, or user activity.
+Prepare the data — Clean errors, handle missing values, select useful features, and organize examples.
+Train a model — An algorithm finds patterns in training data.
+Evaluate the model — Test it on previously unseen data.
+Deploy the model — Use it to make predictions or decisions on new inputs.
+Monitor and improve — Check performance as real-world data changes.
+The goal is generalization: performing well on new data, not merely memorizing the training examples.
